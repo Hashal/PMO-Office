@@ -1,0 +1,2 @@
+Inventory Log
+Lapto - Available
